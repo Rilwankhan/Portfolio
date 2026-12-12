@@ -2635,7 +2635,7 @@ function openCertificate(
 
         'vdart': {
             image:
-                'images/Rilwankhan VDart.png',
+                'images/Rilwankhan Vdart.png',
             title:
                 'Full Stack Development – Industrial Training'
         },
