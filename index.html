@@ -182,18 +182,7 @@
                     <a href="#bio" class="btn btn-outline">Learn More</a>
                 </div>
             </div>
-            <div class="hero-image">
-                <div class="profile-wrapper">
-                    <div class="profile-circle">
-                        <!-- Replace src with your profile photo path -->
-                        <img src="images/Rilwankhan.png" alt="Rilwan Khan" class="profile-img profile-img-main"
-                            onerror="this.style.display='none'; this.parentElement.querySelector('.profile-fallback').style.display='flex';">
-                        <div class="profile-fallback" style="display: none;">
-                            <span>👨‍💻</span>
-                        </div>
-                    </div>
-                    <div class="profile-glow"></div>
-                </div>
+            <div id="three-container"></div>
             </div>
         </div>
     </section>
@@ -219,7 +208,7 @@
                     <div class="bio-content">
                         <div class="bio-image">
                             <!-- Replace src with your profile photo path -->
-                            <img src="images/Rilwankhan.png" alt="Rilwan Khan"
+                            <img src="images/Rilwankhan_about.jpeg" alt="Rilwan Khan"
                                 onerror="this.style.display='none'; this.parentElement.querySelector('.bio-fallback').style.display='flex';">
                             <div class="bio-fallback" style="display: none;">
                                 <span>👨‍💻</span>
@@ -1198,6 +1187,20 @@
             </div>
             <div class="certificates-grid">
 
+
+
+                <div class="certificate-card scroll-animate" data-animation="fadeInUp" data-delay="200"
+                    onclick="openCertificate('vdart')">
+                    <div class="certificate-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h3>Full Stack Development – Industrial Training</h3>
+                    <p>Successfully completed an Industrial Training / Academic Internship in Full Stack Development at Vdart Academy as part of the On-the-Job Training (OJT) program, gaining practical technical experience and strengthening full stack development skills.</p>
+                    <span class="certificate-date">November – December 2026</span>
+                    <div class="view-certificate">Click to view certificate</div>
+                </div>
+
+
                 <div class="certificate-card scroll-animate" data-animation="fadeInUp" data-delay="200"
                   onclick="openCertificate('deloitte')">
                   <div class="certificate-icon">
@@ -1487,7 +1490,13 @@
 
     <!-- Certificate admin UI removed to disable CRUD; site remains read-only -->
 
+    <!-- Three.js Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r75/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.0/TweenMax.min.js"></script>
+    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/175711/bas.js"></script>
+    <script src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/175711/OrbitControls-2.js"></script>
     <script src="script.js"></script>
+    <script src="logo-animation.js"></script>
     <script>
 document.addEventListener("DOMContentLoaded", () => {
 
